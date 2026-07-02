@@ -1,0 +1,1 @@
+{"code":0,"data":{"content":"PASTE_YOUR_SKLAND_TOKEN_HERE"},"msg":"example only"}
